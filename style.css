@@ -58,3 +58,38 @@ body {
     transform: rotate(-45deg);
     transform-origin: top center;
 }
+
+.object {
+    position: absolute;
+    width: 80px;
+    height: 80px;
+    background-image: url("https://i.pinimg.com/originals/1a/29/c1/1a29c11b98c7a163edb253820a284e9f.png");
+    background-size: 25px;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+#website {
+    top: 40px;
+    left: 40px;
+}
+
+#drawing {
+    top: 280px;
+    left: 40px;
+}
+
+#map {
+    top: 160px;
+    left: 310px;
+}
+
+#list {
+    top: 40px;
+    left: 560px;
+}
+
+#song {
+    top: 280px;
+    left: 560px;
+}
