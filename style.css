@@ -130,6 +130,11 @@ body {
     margin-left: -230px;
 }
 
+.stage,
+.drawer {
+    transition: transform 0.6s;
+}
+
 .stage.open-website {
     transform: translateY(100px);
     transition: transform 0.6s 0.4s;
